@@ -1,48 +1,40 @@
-# Sega Diarrah
+# Séga Diarrah
 
-**Founder & CEO of [Tauraco](https://tauraco.io)**  
-Mali-born · France-based
+**Founder & CEO of [Tauraco](https://tauraco.io) · Building [TaskMatch.ai](https://taskmatch.ai) · Born in Mali · Based in France**
 
-I am building Tauraco to connect everyday business operations with institutional financing in OHADA markets. The product brings together enterprise software, financing workflows and a structured record of assets and supporting evidence.
+I’ve spent more than 20 years working on financial systems with Oracle PeopleSoft. I also founded [MaliActu](https://maliactu.net), a news outlet covering Mali.
 
-[Enterprise ERP](https://tauraco.io) · [Financing & Collateral](https://tauraco.ai) · [LinkedIn](https://www.linkedin.com/in/segadiarrah)
+Whether I’m checking a story or reviewing an invoice, I ask the same question. **Can I trace this back to the source?**
 
-## Current focus — Tauraco
+## TaskMatch.ai · Human review for AI agents
 
-Tauraco has two complementary entry points into one ecosystem:
+[TaskMatch](https://taskmatch.ai) lets you ask a person to proofread a report, review a translation or check sources, directly or through an AI assistant. You decide what the agent can delegate, how much it can spend and when its permission expires.
 
-| Product | Audience | Purpose |
-|---|---|---|
-| **[Tauraco.io](https://tauraco.io)** | Businesses and accountants | Invoicing, purchasing, accounting, cash management and preparation of financing requests |
-| **[Tauraco.ai](https://tauraco.ai)** | Financial institutions | Structured financing applications, asset verification, collateral documentation and evidence |
+For example, an agent drafts a market report. A reviewer checks the figures against the original sources and returns an annotated copy with links. You can then accept the work or request changes.
 
-**Tauraco Collateral** connects business records to assets, verification steps and supporting documents. The aim is to make financing applications easier to assemble, review and trace.
+**For developers** · [Try the MCP demo](https://taskmatch.ai/for-developers) · [API and agent protocols](https://taskmatch.ai/resources/documentation) · [Python and TypeScript SDKs](https://taskmatch.ai/resources/sdk)
 
-The ERP serves businesses in the OHADA region and Europe. Financing availability depends on the relevant institution, jurisdiction and application. Financing decisions and terms remain with the financial institution; Tauraco is not a lender or guarantor.
+## Tauraco · From tender to payment
 
-## Technical work
+Tauraco helps businesses in the OHADA region use their day-to-day records to prepare financing requests.
 
-My projects involve **Python, FastAPI, TypeScript, Next.js, PostgreSQL and Docker**.
+| Who uses it | What they can do |
+| :--- | :--- |
+| **[Tauraco.io](https://tauraco.io)** for businesses | Find tenders, prepare bids, manage invoices and cash flow in the ERP, and apply for contract guarantees or financing. |
+| **[Tauraco Collateral](https://tauraco.ai)** for banks | Review assets and proposed collateral, check supporting documents and record what the credit team verified. |
 
-Areas of focus include business workflows, document processing, API integration and traceability. Tauraco combines ERP data with OCR, validation and scoring to support dossier preparation and review.
+When a supplier requests financing, a credit analyst can match the invoice to the signed delivery note and check the payment terms in the contract. The bank sets the terms and makes the credit decision. Tauraco provides the software.
 
-## Background
+## Engineering & collaboration
 
-| | |
-|---|---|
-| **Current role** | Founder & CEO, Tauraco |
-| **Previous experience** | Société Générale · AXA · Santander · Saint-Gobain · CNPI |
-| **Education** | CELSA Paris-Sorbonne |
-| **Based in** | France |
+I work with **Python, FastAPI, TypeScript, Next.js, PostgreSQL, Docker and Oracle PeopleSoft**. My other projects include [Kankele](https://kankele.com), an electronic signature platform.
 
-## Other projects
+<details>
+<summary>Professional background</summary>
 
-- **[Kankele](https://kankele.com)** — digital trust, electronic signatures and identity workflows.
-- **[MaliActu](https://maliactu.net)** — digital news and information focused on Mali.
-- **[TaskMatch](https://github.com/segadiarrah/taskmatch)** — an AI-assisted freelance matching project.
+- **Experience** · Société Générale, AXA, Santander, Saint-Gobain and CNPI
+- **Education** · CELSA Paris-Sorbonne
 
-## Connect
+</details>
 
-For investment discussions, institutional partnerships or a product walkthrough, contact me on **[LinkedIn](https://www.linkedin.com/in/segadiarrah)**.
-
-Explore **[tauraco.io](https://tauraco.io)** for the enterprise product and **[tauraco.ai](https://tauraco.ai)** for financing infrastructure and Collateral.
+If you’re connecting an AI agent to human reviewers or working on SME finance in the OHADA region, [get in touch on LinkedIn](https://www.linkedin.com/in/segadiarrah).
