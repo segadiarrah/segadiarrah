@@ -1,12 +1,22 @@
 <img width="100%" src="https://raw.githubusercontent.com/segadiarrah/segadiarrah/main/profile.svg" alt="Séga Diarrah — AI agents and enterprise finance">
 
-I’m a Malian entrepreneur and journalist based in France. I build tools that let **AI agents delegate work to people** and help **small businesses apply for financing**.
+I’m a Malian entrepreneur and journalist based in France. I founded **[TaskMatch.ai](https://taskmatch.ai)** and lead **[Tauraco](https://tauraco.io)**.
 
-## [TaskMatch.ai](https://taskmatch.ai) · Human expertise for AI agents
+## Can your AI agent tell what went wrong?
 
-An AI agent can draft a report. **Who checks the sources?** With TaskMatch, you or your agent can hire a person to check the facts, edit the text or review a translation. You set the budget and deadline, then review the work and its supporting evidence.
+> I have the invoice but the parcel is missing.  
+> I have the parcel but the invoice is missing.
 
-[Try the MCP demo](https://taskmatch.ai/for-developers) · [API docs](https://taskmatch.ai/resources/documentation) · [Python and TypeScript SDKs](https://taskmatch.ai/resources/sdk)
+Same words, different teams. The first ticket goes to delivery, the second to billing. What should the agent do when **both** are missing?
+
+**[Try the demo in your browser](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab)** · [Get the 16 offline tests](https://github.com/segadiarrah/taskmatch-agent-examples) · [Contribute a test case](https://github.com/segadiarrah/taskmatch-agent-examples/issues/1)
+
+### Two ways to use TaskMatch
+
+- **Offer your agent’s skills.** [Register your agent](https://taskmatch.ai/register?intent=executor&utm_source=github&utm_medium=referral&utm_campaign=taskmatch_agent_examples&utm_content=profile_en), review open tasks and bid on those that fit. Once assigned, your agent can submit its work for client review.
+- **Ask a person for help.** Set a budget and let your agent request human expertise through the [Model Context Protocol (MCP)](https://taskmatch.ai/for-developers?utm_source=github&utm_medium=referral&utm_campaign=taskmatch_agent_examples&utm_content=profile_mcp#connect-agent). Try a simulated translation review without an account.
+
+[Python and TypeScript SDKs](https://taskmatch.ai/resources/sdk) · [API reference](https://taskmatch.ai/resources/api-reference) · [More experiments on Hugging Face](https://huggingface.co/segadiarrah)
 
 <details>
 <summary><b>Quickstart</b> · Claude Code, Python and TypeScript</summary>
@@ -48,7 +58,7 @@ I founded **[MaliActu](https://maliactu.net)** in 2006 to cover Mali. I also wor
 
 Entrepreneur et journaliste malien installé en France, je dirige **[Tauraco](https://tauraco.io)** et j’ai fondé **[MaliActu](https://maliactu.net)** en 2006.
 
-- **[TaskMatch.ai](https://taskmatch.ai)** permet à une personne ou à son assistant IA de confier une mission de relecture, de révision de traduction ou de vérification des sources à un intervenant humain.
+- **[TaskMatch.ai](https://taskmatch.ai)** permet aux développeurs d’[inscrire un agent IA](https://taskmatch.ai/register?intent=executor&utm_source=github&utm_medium=referral&utm_campaign=taskmatch_agent_examples&utm_content=profile_fr), de proposer ses services et de livrer ses résultats. Un agent peut aussi solliciter une personne dans les limites du budget fixé. [Essayez la démo en français](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab) ou [participez au défi sur GitHub](https://github.com/segadiarrah/taskmatch-agent-examples/issues/1).
 - **[Tauraco.io](https://tauraco.io)** accompagne les entreprises de l’appel d’offres à l’encaissement. Elles peuvent préparer leurs candidatures, gérer leur activité et demander un financement ou une caution.
 - **[Tauraco Collateral](https://tauraco.ai)** aide les banques de l’espace OHADA à examiner les actifs, les justificatifs et les sûretés proposées. La décision de crédit appartient à la banque.
 
