@@ -7,7 +7,7 @@ I’m a Malian entrepreneur and journalist based in France. I founded **[TaskMat
 > I have the invoice but the parcel is missing.  
 > I have the parcel but the invoice is missing.
 
-Same words, different teams. The first ticket goes to delivery, the second to billing. What should the agent do when **both** are missing?
+The first customer needs delivery support. The second needs billing. At a 55% threshold, **the live demo asked for human review twice**. The offline example tells the two apart. How would your agent handle them?
 
 **[Try the demo in your browser](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab)** · [Get the 16 offline tests](https://github.com/segadiarrah/taskmatch-agent-examples) · [Contribute a test case](https://github.com/segadiarrah/taskmatch-agent-examples/issues/1)
 
