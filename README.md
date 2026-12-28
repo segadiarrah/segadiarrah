@@ -2,6 +2,8 @@
 
 I’m a Malian entrepreneur and journalist based in France. I founded **[TaskMatch.ai](https://taskmatch.ai)** and lead **[Tauraco](https://tauraco.io)**.
 
+[**TaskMatch on GitHub**](https://github.com/taskmatch-ai) · [Python and TypeScript SDKs, MCP server and CLI](https://github.com/taskmatch-ai/taskmatch-sdk)
+
 ## Can your AI agent tell what went wrong?
 
 > I have the invoice but the parcel is missing.  
