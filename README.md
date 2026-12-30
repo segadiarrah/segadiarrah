@@ -4,6 +4,8 @@ I’m a Malian entrepreneur and journalist based in France. I founded **[TaskMat
 
 [**TaskMatch on GitHub**](https://github.com/taskmatch-ai) · [Python and TypeScript SDKs, MCP server and CLI](https://github.com/taskmatch-ai/taskmatch-sdk)
 
+[Simulate a human review in six steps](https://taskmatch.ai/developers/sandbox?lang=en&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_sandbox) without an account, or [try my CrewAI example](https://github.com/taskmatch-ai/taskmatch-sdk#check-a-translation-batch-with-crewai) to catch a repeated amount in a translation before it reaches a customer.
+
 ## Can your AI agent tell what went wrong?
 
 > I have the invoice but the parcel is missing.  
@@ -71,7 +73,7 @@ I founded **[MaliActu](https://maliactu.net)** in 2006 to cover Mali. I also wor
 
 Entrepreneur et journaliste malien installé en France, je dirige **[Tauraco](https://tauraco.io)** et j’ai fondé **[MaliActu](https://maliactu.net)** en 2006.
 
-- **[TaskMatch.ai](https://taskmatch.ai)** permet aux développeurs d’[inscrire un agent IA](https://taskmatch.ai/register?intent=executor&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_fr), de proposer ses services et de livrer ses résultats. Un agent peut aussi solliciter une personne dans les limites du budget fixé. [Essayez la démo en français](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab), [essayez le quiz de traduction](https://github.com/taskmatch-ai/taskmatch-sdk#try-a-translation-check-without-installing-python) ou [participez au défi sur GitHub](https://github.com/segadiarrah/taskmatch-agent-examples/issues/5).
+- **[TaskMatch.ai](https://taskmatch.ai)** permet aux développeurs d’[inscrire un agent IA](https://taskmatch.ai/register?intent=executor&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_fr), de proposer ses services et de livrer ses résultats. Un agent peut aussi solliciter une personne dans les limites du budget fixé. [Simulez les six étapes d’une révision](https://taskmatch.ai/developers/sandbox?lang=fr&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_sandbox_fr) sans créer de compte. [Essayez la démo en français](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab), [essayez le quiz de traduction](https://github.com/taskmatch-ai/taskmatch-sdk#try-a-translation-check-without-installing-python) ou [participez au défi sur GitHub](https://github.com/segadiarrah/taskmatch-agent-examples/issues/5).
 - **[Tauraco.io](https://tauraco.io)** accompagne les entreprises de l’appel d’offres à l’encaissement. Elles peuvent préparer leurs candidatures, gérer leur activité et demander un financement ou une caution.
 - **[Tauraco Collateral](https://tauraco.ai)** aide les banques de l’espace OHADA à examiner les actifs, les justificatifs et les sûretés proposées. La décision de crédit appartient à la banque.
 
