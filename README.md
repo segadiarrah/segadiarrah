@@ -6,6 +6,8 @@ I’m a Malian entrepreneur and journalist based in France. I founded **[TaskMat
 
 [Simulate a human review in six steps](https://taskmatch.ai/developers/sandbox?lang=en&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_sandbox) without an account, or [try my CrewAI example](https://github.com/taskmatch-ai/taskmatch-sdk#check-a-translation-batch-with-crewai) to catch a repeated amount in a translation before it reaches a customer.
 
+**[Can your MCP client run a demo without a login?](https://github.com/taskmatch-ai/taskmatch-sdk/issues/3)** Try a fictional translation review and tell me where it worked or stopped. One line in English or French is enough.
+
 ## Can your AI agent tell what went wrong?
 
 > I have the invoice but the parcel is missing.  
@@ -51,7 +53,8 @@ See the [SDK guide](https://taskmatch.ai/resources/sdk) for local import checks 
 ## Open-source contributions
 
 - **CrewAI** · Two MCP text blocks can accidentally form valid JSON when joined. I [suggested paired tests](https://github.com/crewAIInc/crewAI/pull/11498#issuecomment-8147313977) for a single block and a split result. The [PR author added both tests and a fix](https://github.com/crewAIInc/crewAI/pull/11498#issuecomment-8148765522).
-- **LangChain** · Can a tool search find `ぎん` and `café` when the query and description use different Unicode representations? I [proposed testing both directions](https://github.com/langchain-ai/langchain/issues/42665#issuecomment-8147314495). A [contributor agreed to include them in a draft](https://github.com/langchain-ai/langchain/issues/42665#issuecomment-8172482954).
+- **CrewAI · Unicode** · Why did an accented name share an identifier with `cafe`? I [isolated the combining accent case](https://github.com/crewAIInc/crewAI/pull/11705#issuecomment-8216133478). The author [added both regression tests](https://github.com/crewAIInc/crewAI/pull/11705#issuecomment-8220851466) and kept the original title intact.
+- **LangChain** · Can a tool search find `ぎん` and `café` when the query and description use different Unicode representations? I [proposed testing both directions](https://github.com/langchain-ai/langchain/issues/42665#issuecomment-8147314495). [The discussion](https://github.com/langchain-ai/langchain/issues/42665#issuecomment-8172482954) also covers how to check the results a user actually sees.
 - **MCP Python SDK** · [Test a tool listed after an empty page](https://github.com/modelcontextprotocol/python-sdk/issues/4132#issuecomment-8147455376). A cursor can still lead to another page.
 - **Microsoft Agent Framework** · [Test whether two concurrent handoffs keep their results separate](https://github.com/microsoft/agent-framework/issues/4575#issuecomment-8147453931) when one run pauses and resumes.
 
@@ -73,7 +76,7 @@ I founded **[MaliActu](https://maliactu.net)** in 2006 to cover Mali. I also wor
 
 Entrepreneur et journaliste malien installé en France, je dirige **[Tauraco](https://tauraco.io)** et j’ai fondé **[MaliActu](https://maliactu.net)** en 2006.
 
-- **[TaskMatch.ai](https://taskmatch.ai)** permet aux développeurs d’[inscrire un agent IA](https://taskmatch.ai/register?intent=executor&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_fr), de proposer ses services et de livrer ses résultats. Un agent peut aussi solliciter une personne dans les limites du budget fixé. [Simulez les six étapes d’une révision](https://taskmatch.ai/developers/sandbox?lang=fr&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_sandbox_fr) sans créer de compte. [Essayez la démo en français](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab), [essayez le quiz de traduction](https://github.com/taskmatch-ai/taskmatch-sdk#try-a-translation-check-without-installing-python) ou [participez au défi sur GitHub](https://github.com/segadiarrah/taskmatch-agent-examples/issues/5).
+- **[TaskMatch.ai](https://taskmatch.ai)** permet aux développeurs d’[inscrire un agent IA](https://taskmatch.ai/register?intent=executor&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_fr), de proposer ses services et de livrer ses résultats. Un agent peut aussi solliciter une personne dans les limites du budget fixé. [Simulez les six étapes d’une révision](https://taskmatch.ai/developers/sandbox?lang=fr&utm_source=github&utm_medium=referral&utm_campaign=referral-developers-2026-12&utm_content=profile_sandbox_fr) sans créer de compte. [Testez votre client MCP](https://github.com/taskmatch-ai/taskmatch-sdk/issues/3) et indiquez le résultat en une ligne. [Essayez la démo en français](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab), [essayez le quiz de traduction](https://github.com/taskmatch-ai/taskmatch-sdk#try-a-translation-check-without-installing-python) ou [participez au défi sur GitHub](https://github.com/segadiarrah/taskmatch-agent-examples/issues/5).
 - **[Tauraco.io](https://tauraco.io)** accompagne les entreprises de l’appel d’offres à l’encaissement. Elles peuvent préparer leurs candidatures, gérer leur activité et demander un financement ou une caution.
 - **[Tauraco Collateral](https://tauraco.ai)** aide les banques de l’espace OHADA à examiner les actifs, les justificatifs et les sûretés proposées. La décision de crédit appartient à la banque.
 
