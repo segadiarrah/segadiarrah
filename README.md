@@ -17,9 +17,9 @@ I’m a Malian entrepreneur and journalist based in France. I founded **[TaskMat
 
 The first customer needs delivery support. The second needs billing. At a 55% threshold, **the live demo asked for human review twice**. The offline example tells the two apart. How would your agent handle them?
 
-**[Try the demo in your browser](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab)** · [Get the 35 offline tests](https://github.com/segadiarrah/taskmatch-agent-examples) · [Try the translation quiz](https://github.com/taskmatch-ai/taskmatch-sdk#try-a-translation-check-without-installing-python)
+**[Try the demo in your browser](https://huggingface.co/spaces/tauraco/taskmatch-agent-lab)** · [Get the 38 offline tests](https://github.com/segadiarrah/taskmatch-agent-examples) · [Try the translation quiz](https://github.com/taskmatch-ai/taskmatch-sdk#try-a-translation-check-without-installing-python)
 
-[One contribution](https://github.com/segadiarrah/taskmatch-agent-examples/pull/2) taught the example to catch two problems in one ticket. [Another](https://github.com/segadiarrah/taskmatch-agent-examples/pull/4) distinguished a missing invoice from a missing reply about an invoice. [A third contributor](https://github.com/segadiarrah/taskmatch-agent-examples/pull/6) added six Spanish cases. [Can you help distinguish a duplicate charge from a denial?](https://github.com/segadiarrah/taskmatch-agent-examples/issues/7)
+[One contribution](https://github.com/segadiarrah/taskmatch-agent-examples/pull/2) taught the example to catch two problems in one ticket. [Another](https://github.com/segadiarrah/taskmatch-agent-examples/pull/4) distinguished a missing invoice from a missing reply about an invoice. [A third contributor](https://github.com/segadiarrah/taskmatch-agent-examples/pull/6) added six Spanish cases and [came back with three more](https://github.com/segadiarrah/taskmatch-agent-examples/pull/8). [Can a comma change the route?](https://github.com/segadiarrah/taskmatch-agent-examples/issues/9)
 
 [Try the Python example](https://github.com/taskmatch-ai/taskmatch-sdk#try-a-python-agent-in-one-minute) to catch a missing order ID in a French translation. It runs offline without an account.
 
